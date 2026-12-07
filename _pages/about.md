@@ -11,7 +11,7 @@ redirect_from:
 **Dongyue Guo** is currently an associate professor with the College of Computer Science, Sichuan University (SCU), Chengdu, China. He received Ph.D. degree from the College of Computer Science, Sichuan University, 2023. His research focuses on intelligent transportation systems, air traffic management, trajectory prediction, and AI-driven decision support technologies. He has led multiple nationally funded research projects and has established a strong publication record in top-tier journals and conferences across transportation engineering and artificial intelligence. 
 
 
-**郭东岳**，四川大学副研究员（专职科研）。目前，主持国家自然科学基金2项，包括青年科学基金（C类）1项、民航联合基金课题1项（合作单位主持），省部级项目/课题3项；获得中国航空学会科技进步二等奖1项、中国智能交通协会科技进步二等奖1项、入选CCF智能交通分会博士学位论文激励计划；以第一/通信作者身份发表学术论文10余篇，包括**Nature Communications**、IEEE TNNLS、IEEE TITS、Transportation Research Part E、PR、CJA、IEEE TIM、IEEE TCAS-II、ACM TALLIP、AAAI、ACM Multimedia等业内旗舰期刊/会议；申请发明专利20余件。
+**郭东岳**，四川大学副研究员（专职科研）。目前，主持国家自然科学基金2项，包括青年科学基金（C类）1项、民航联合基金课题1项（合作单位主持），省部级及以下项目/课题7项；入选中国指挥与控制学会青年人才托举工程、CCF智慧交通分会博士学位论文激励计划；获得中国航空学会科技进步二等奖、中国智能交通协会科技进步二等奖；以第一/通信作者身份发表学术论文10余篇，包括**Nature Communications**、IEEE TNNLS、IEEE TITS、Transportation Research Part E、PR、CJA、IEEE TIM、JRESS、IEEE TCAS-II、ACM TALLIP、AAAI、ACM Multimedia等业内旗舰期刊/会议；申请发明专利20余件。
 
 
 **Email:** dongyueguo@scu.edu.cn
@@ -65,13 +65,17 @@ Proceedings of the 31st ACM International Conference on Multimedia, 2023:213-221
 Guoxin Huang, Fengshuo Ye, Yi Lin, Hongyu Yang, Yunxiang Han, **Dongyue Guo**. <br>
 Pattern Recognition, 2026, 180, 114206. (Corresponding author) <br>
 
+1. *Enhancing aviation safety: A Semantic-Aware Siamese Network forfine-grained readback error detection in air traffic control.* <br>
+Yi Lin, Wang Yue, Zhen Yan, Xinyi Liu, Jianping Zhang, **Dongyue Guo**. <br>
+Reliability Engineering and System Safety, 2026. https://doi.org/10.1016/j.ress.2026.113507 (Corresponding author) <br>
+
 1. *Multi-resolution temporal encoding enhanced air traffic flow prediction with frequency-aware decomposition.* <br>
 Fengshuo Ye, **Dongyue Guo**, Hongmin Du, Zheng Luo, Yi Lin. <br>
 Transportation Research Part E: Logistics and Transportation Review, 2025, 213, 104976. (Co-corresponding author) <br>
 
 1. *AV-RISE: Hierarchical Cross-Modal Denoising for Learning Robust Audio-Visual Speech Representation.* <br>
 Zhishuo Zhao, Yi Lin, **Dongyue Guo**, Junyu Fan. <br>
-Proceedings of the 33st ACM International Conference on Multimedia, 2025:2054-2063. (***<span style="color:#FF7D00">CCF-A</span>***, Co-corresponding author) <br>
+Proceedings of the 33rd ACM International Conference on Multimedia, 2025:2054-2063. (***<span style="color:#FF7D00">CCF-A</span>***, Co-corresponding author) <br>
 
 1. *Enhancing Speech Activity Detection in Air Traffic Control Communication via Push-to-Talk Event Identification.* <br>
 **Dongyue Guo**, Xuehang You, Wang Yue, Chunpeng Wang, Jianwei Zhang, Yi Lin. <br>
@@ -85,8 +89,6 @@ IEEE Transactions on Circuits and Systems II: Express Briefs, 2023, 70(9):3714-3
 **Dongyue Guo**, Jianwei Zhang, Bo Yang, Yi Lin. <br> 
 ACM Transactions on Asian and Low-Resource Language Information Processing, 2023, 22(4), 102. 
 
-
-
 Funds and Projects
 =====
 * Young Scientists Fund of the National Natural Science Foundation of China, **Principal Investigator**
@@ -94,7 +96,9 @@ Funds and Projects
 
 Honors and Awards
 =====
-* 中国计算机学会智能交通分会，优秀博士学位论文激励计划，2025.11. （当年全国仅2人）
+* 中国指挥与控制学会，青年人才托举工程，2026.12. 
+* 中国计算机学会智慧交通分会，优秀博士学位论文激励计划，2025.11. （当年全国仅2人）
+* 中国指挥与控制学会，技术发明一等奖，2026.09.
 * 中国智能交通协会，科技进步二等奖，2025.09.
 * 中国航空学会，科技进步二等奖，2023.08. 
 
