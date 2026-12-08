@@ -11,7 +11,7 @@ redirect_from:
 **Dongyue Guo** is currently an associate professor with the College of Computer Science, Sichuan University (SCU), Chengdu, China. He received Ph.D. degree from the College of Computer Science, Sichuan University, 2023. His research focuses on intelligent transportation systems, air traffic management, trajectory prediction, and AI-driven decision support technologies. He has led multiple nationally funded research projects and has established a strong publication record in top-tier journals and conferences across transportation engineering and artificial intelligence. 
 
 
-**郭东岳**，四川大学副研究员（专职科研）。目前，主持国家自然科学基金2项，包括青年科学基金（C类）1项、民航联合基金课题1项（合作单位主持），省部级及以下项目/课题7项；入选中国指挥与控制学会青年人才托举工程、CCF智慧交通分会博士学位论文激励计划；获得中国航空学会科技进步二等奖、中国智能交通协会科技进步二等奖；以第一/通信作者身份发表学术论文10余篇，包括**Nature Communications**、IEEE TNNLS、IEEE TITS、Transportation Research Part E、PR、CJA、IEEE TIM、JRESS、IEEE TCAS-II、ACM TALLIP、AAAI、ACM Multimedia等业内旗舰期刊/会议；申请发明专利20余件。
+**郭东岳**，四川大学副研究员（专职科研）。目前，主持国家自然科学基金2项，包括青年科学基金（C类）1项、民航联合基金课题1项（合作单位主持），省部级及以下项目/课题7项；入选**中国指挥与控制学会青年人才托举工程**、CCF智慧交通分会博士学位论文激励计划；获得中国指挥与控制学会技术发明一等奖、中国航空学会科技进步二等奖、中国智能交通协会科技进步二等奖；以第一/通信作者身份发表学术论文10余篇，包括**Nature Communications**（2篇）、IEEE TNNLS、IEEE TITS、Transportation Research Part E、PR、CJA、IEEE TIM、JRESS、IEEE TCAS-II、ACM TALLIP、AAAI、ACM Multimedia等业内旗舰期刊/会议；申请发明专利20余件。
 
 
 **Email:** dongyueguo@scu.edu.cn
@@ -35,7 +35,7 @@ Nature Communications, 2024, 15, 9662. (***<span style="color:#FF7D00">Nature �
 
 1. *Flight trajectory prediction enabled by time-frequency wavelet transform.* [[Paper](https://www.nature.com/articles/s41467-023-40903-9)] [[Code](https://doi.org/10.5281/zenodo.8238768)] <br>
 Zheng Zhang, **Dongyue Guo**, Shizhong Zhou, Jianwei Zhang, Yi Lin. <br>
-Nature Communications, 2023, 14, 5258 (***<span style="color:#FF7D00">Nature 子刊, ESI Highly Cited Paper</span>***) <br> 
+Nature Communications, 2023, 14, 5258 (***<span style="color:#FF7D00">Nature 子刊, ESI Highly Cited Paper，ESI Hot Paper</span>***) <br> 
 
 1. *A non-autoregressive multi-horizon flight trajectory prediction framework with gray code representation.* [[Paper](https://ieeexplore.ieee.org/abstract/document/11198840)] [[Code](https://github.com/gdy-scu/FlightBERT_PP_V2)] <br>
 **Dongyue Guo**, Zheng Zhang, Fengshuo Ye, Zhen Yan, Jianwei Zhang, Hongyu Yang, Yi Lin. <br>
@@ -51,7 +51,7 @@ IEEE Transactions on Intelligent Transportation Systems, 2023, 24(2):1828-1842.
 
 1. *Multi-modal intelligent situation awareness in real-time air traffic control: Control intent understanding and flight trajectory prediction.* <br>
 **Dongyue Guo**, Jianwei Zhang, Bo Yang, Yi Lin. <br>
-Chinese Journal of Aeronautics, 2025, 38(6), 103376. (***<span style="color:#FF7D00">入选期刊亮点文章，ESI Highly Cited Paper，ESI Hot Paper</span>***) <br>
+Chinese Journal of Aeronautics, 2025, 38(6), 103376. (***<span style="color:#FF7D00">入选期刊亮点论文、2026年度高影响力论文，ESI Highly Cited Paper，ESI Hot Paper</span>***) <br>
 
 1. *Exploring Contextual Knowledge-Enhanced Speech Recognition in Air Traffic Control Communication: A Comparative Study.* <br>
 **Dongyue Guo**, Shiyu Zhang, Jianwei Zhang, Bo Yang, Yi Lin. <br>
